@@ -1,0 +1,52 @@
+.service-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 320px;
+  /* box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08); */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  /* transform: translateY(-6px); */
+  box-shadow: 2px 2px 0 var(--primary-color);
+  transition: all 0.8s;
+}
+
+.service-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background-color: var(--secondary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color:black;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.service-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.service-desc {
+ font-family: 'Inter', 'Poppins', system-ui, -apple-system, sans-serif;
+  font-size: clamp(0.95rem, 1vw, 1.05rem);
+  line-height: 1.7;
+  letter-spacing: 0.2px;
+  color: #4b5563; /* neutral gray */
+  margin-bottom: 1rem;
+}
+
+.service-link {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color:black;
+  cursor: pointer;
+}
