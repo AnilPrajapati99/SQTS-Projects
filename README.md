@@ -1,16 +1,31 @@
-# React + Vite
+# 📌 Project Overview
+This project was developed as part of my internship selection process to demonstrate my skills in building clean, responsive, and user-friendly web interfaces. The goal of this project is to showcase practical front-end development skills using modern technologies and best practices.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎯 Purpose of the Project
+The primary objective of this project is to design and develop a responsive company service landing page that reflects real-world requirements. It focuses on UI design, component reusability, responsiveness, and smooth user interactions.
 
-Currently, two official plugins are available:
+# 🛠 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React.js
+- HTML5 & CSS3
+- Lucide React (Icons)
+- Responsive Design (Media Queries)
 
-## React Compiler
+# ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fully responsive layout for mobile and desktop
+- Clean and modern UI design
+- Reusable React components
+- Smooth transitions and hover effects
+- Structured and scalable project architecture
 
-## Expanding the ESLint configuration
+# 📚 Learning Outcome
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Through this project, I strengthened my understanding of:
+- Component-based architecture in React
+- State management and UI interactions
+- Responsive design principles
+- Writing clean and maintainable code
+
+# 🚀 Note
+This project was created specifically for internship purposes to demonstrate my front-end development capabilities and is intended for learning and evaluation.
